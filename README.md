@@ -21,14 +21,14 @@ La seguridad de la información en entornos corporativos va más allá del sopor
 
 ---
 
-## 🏗️ Cómo está Organizado este Marco (De la Ley al Control Técnico)
+## Cómo está Organizado este Marco (De la Ley al Control Técnico)
 
 En lugar de agrupar documentos de forma aislada, el repositorio sigue el **orden lógico con el que se construye y audita un programa real de ciberseguridad**, avanzando desde el mandato legal hasta la validación técnica:
 
 1. **Nivel 1 · Marco Legal y Regulación Técnica (`01-marco-legal-venezuela` y `02-suscerte-venezuela`):** Establece el sustento jurídico aplicable en Venezuela: delitos informáticos, validez de firmas y mensajes de datos, telecomunicaciones, clasificación de información y auditoría TIC.
 2. **Nivel 2 · Gobernanza, Riesgo y Arquitectura (`03-estandares-iso-iec` y `04-marcos-nist`):** Traduce las obligaciones en políticas corporativas, análisis de riesgos, continuidad del negocio, privacidad, arquitectura *Zero Trust* y respuesta a incidentes.
 3. **Nivel 3 · Controles Operativos y Endurecimiento (`05-controles-cis`):** Convierte los lineamientos de gobierno en configuraciones técnicas concretas sobre identidad, servidores, redes y almacenamiento en la nube.
-4. **Nivel 4 · Validación frente a Amenazas Reales (`06-mitre-attck`):** Evalúa si los controles implementados cubren efectivamente las tácticas y técnicas empleadas en incidentes reales.
+4. **Nivel 4 · Validación frente a Amenazas Reales (`06-mitre-attck`):** Contextualiza como evaluar si los controles implementados cubren efectivamente las tácticas y técnicas empleadas en incidentes reales.
 
 ---
 
@@ -45,7 +45,7 @@ En lugar de agrupar documentos de forma aislada, el repositorio sigue el **orden
 
 ---
 
-## 🔍 Resumen Técnico por Módulo
+## Resumen Técnico por Módulo
 
 <details>
 <summary><strong>⚖️ 01 · Marco Legal de Venezuela</strong> (<code>01-marco-legal-venezuela</code>) — Legislación TIC, telecomunicaciones y protección de datos</summary>
