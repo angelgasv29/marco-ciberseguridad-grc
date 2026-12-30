@@ -45,7 +45,7 @@ En lugar de agrupar documentos de forma aislada, el repositorio sigue el **orden
 
 ---
 
-## Resumen Técnico por Módulo
+## Resumen Técnico por Módulo (Desplegables para cada módulo):
 
 <details>
 <summary><strong>⚖️ 01 · Marco Legal de Venezuela</strong> (<code>01-marco-legal-venezuela</code>) — Legislación TIC, telecomunicaciones y protección de datos</summary>
