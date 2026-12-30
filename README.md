@@ -128,7 +128,7 @@ En la práctica operativa, las leyes establecen **qué debe protegerse**, los es
 ## ⚖️ Cumplimiento Legal y Propiedad Intelectual
 
 - **Documentación pública y abierta:** Las leyes venezolanas, providencias oficiales de SUSCERTE y publicaciones técnicas de NIST se alojan en calidad de documentos públicos o de distribución abierta oficial. **CIS Controls v8.1** se mantiene con atribución expresa al Center for Internet Security para fines educativos y no comerciales.
-- **Respeto a estándares con derechos reservados:** Los textos íntegros sujetos a licencias restrictivas —como las normas **ISO/IEC** y los **CIS Benchmarks**— no se redistribuyen en este repositorio público; su aplicación en el área se documenta mediante índices técnicos de referencia en sus directorios correspondientes.
+- **Respeto a estándares con derechos reservados:** Los textos íntegros sujetos a licencias restrictivas como las normas **ISO/IEC**, no se redistribuyen en este repositorio público; su aplicación en el área se documenta mediante índices técnicos de referencia en sus directorios correspondientes.
 - **Alcance:** Este repositorio tiene fines estrictamente informativos, documentales y de referencia técnica en ciberseguridad y GRC. No sustituye asesoría jurídica formal ni auditorías oficiales de certificación.
 
 ---
