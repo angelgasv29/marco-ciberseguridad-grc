@@ -1,7 +1,6 @@
-<div align="center">
-
 # 🛡️ Marco de Ciberseguridad y GRC
-### Arquitectura Documental: Legislación TIC de Venezuela e Integración con Estándares Internacionales
+
+**Integración de la Legislación TIC de Venezuela con Estándares Internacionales de Seguridad y Cumplimiento**
 
 ![Enfoque](https://img.shields.io/badge/Enfoque-Ciberseguridad_%26_GRC-0F172A?style=flat-square)
 ![Venezuela](https://img.shields.io/badge/Marco_Nacional-Legislación_TIC_%7C_SUSCERTE-1D4ED8?style=flat-square)
@@ -10,15 +9,11 @@
 ![CIS](https://img.shields.io/badge/CIS-Controls_v8.1_%7C_Hardening-B45309?style=flat-square)
 ![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK_Mapping_%26_CTI-B91C1C?style=flat-square)
 
-*Base de conocimiento técnica estructurada por capas para alinear el marco legal y regulatorio venezolano con sistemas de gestión internacional, arquitectura de controles, endurecimiento de infraestructura y defensa basada en amenazas.*
-
-</div>
-
 ---
 
 ## 🎯 Propósito y Enfoque Profesional
 
-La ciberseguridad efectiva exige trazabilidad completa entre **obligación legal**, **gobierno del riesgo** y **control técnico verificable**. Este repositorio consolida el marco de referencia que utilizo para diseñar, auditar y fortalecer arquitecturas seguras, conectando:
+La ciberseguridad efectiva exige trazabilidad completa entre **obligación legal**, **gobierno del riesgo** y **control técnico verificable**. Este repositorio consolida el marco documental que utilizo para diseñar, auditar y fortalecer infraestructuras seguras, conectando:
 
 - **Cumplimiento regulatorio local:** Legislación TIC venezolana, telecomunicaciones, interoperabilidad, protección de datos y normativa técnica de **SUSCERTE**.
 - **Gobernanza y gestión de riesgos:** Sistemas de gestión **ISO/IEC** (seguridad, privacidad, IA, continuidad, servicios TI y auditoría) y marcos **NIST** (CSF 2.0, SP 800-53, respuesta a incidentes, identidad digital, *Zero Trust* y riesgos de IA).
@@ -26,27 +21,27 @@ La ciberseguridad efectiva exige trazabilidad completa entre **obligación legal
 
 ---
 
-## 🏗️ Arquitectura por Capas
+## 🏗️ Cómo está Organizado este Marco (De la Ley al Control Técnico)
 
-```mermaid
-flowchart TB
-    L1["⚖️ Capa 1 · Marco Legal Nacional<br/>01-marco-legal-venezuela"] --> L2["🔐 Capa 2 · Regulación Técnica y PKI<br/>02-suscerte-venezuela"]
-    L2 --> L3["📐 Capa 3 · Gobernanza, Riesgo y Arquitectura<br/>03-estandares-iso-iec  ·  04-marcos-nist"]
-    L3 --> L4["🛠️ Capa 4 · Controles Operativos y Amenazas<br/>05-controles-cis  ·  06-mitre-attck"]
-```
+En lugar de agrupar documentos de forma aislada, el repositorio sigue el **orden lógico con el que se construye un programa real de seguridad de la información**, avanzando desde el mandato legal hasta la validación técnica frente a ataques:
+
+1. **Nivel 1 · Qué exige la ley (`01-marco-legal-venezuela` y `02-suscerte-venezuela`):** Define las obligaciones jurídicas, responsabilidades penales, validez de firmas electrónicas, clasificación de información y requisitos de auditoría TIC aplicables en Venezuela.
+2. **Nivel 2 · Cómo se gobierna y gestiona el riesgo (`03-estandares-iso-iec` y `04-marcos-nist`):** Traduce esas obligaciones en políticas corporativas, análisis de riesgos, arquitectura *Zero Trust*, planes de continuidad y procedimientos de respuesta a incidentes reconocidos internacionalmente.
+3. **Nivel 3 · Qué controles técnicos se configuran (`05-controles-cis`):** Convierte las políticas en acciones concretas sobre servidores, redes, cuentas y almacenamiento en la nube mediante controles priorizados (CIS Controls v8.1) y guías de endurecimiento (*hardening*).
+4. **Nivel 4 · Cómo se valida frente a amenazas reales (`06-mitre-attck`):** Verifica si los controles implementados realmente detectan o bloquean las tácticas y técnicas usadas por atacantes reales, cerrando brechas antes de un incidente.
 
 ---
 
 ## 📂 Mapa del Repositorio
 
-| Capa | Módulo | Directorio | Alcance Principal | Disponibilidad / Licencia |
-| :---: | :--- | :--- | :--- | :--- |
-| **01** | ⚖️ Marco Legal Nacional | [`01-marco-legal-venezuela`](./01-marco-legal-venezuela/) | Leyes TIC de Venezuela, telecomunicaciones, interoperabilidad, plan sectorial y análisis de datos personales. | Documentos públicos oficiales |
-| **02** | 🔐 Normativa SUSCERTE | [`02-suscerte-venezuela`](./02-suscerte-venezuela/) | Providencias, clasificación de información, normas PKI, auditoría TIC, PEI 2026–2031 y guías prácticas. | Material oficial de libre acceso |
-| **03** | 📐 Estándares ISO/IEC | [`03-estandares-iso-iec`](./03-estandares-iso-iec/) | Catálogo de 10 normas ISO/IEC aplicadas a SGSI, riesgos, privacidad, IA, continuidad, servicios TI y auditoría. | Referencia privada *(cumplimiento IP)* |
-| **04** | 🧭 Marcos NIST | [`04-marcos-nist`](./04-marcos-nist/) | CSF 2.0, SP 800-53 Rev. 5.2.0, SP 800-61 Rev. 3, SP 800-63-4, SP 800-207 (*Zero Trust*) y AI RMF 1.0. | Dominio público oficial |
-| **05** | 🛠️ Controles CIS | [`05-controles-cis`](./05-controles-cis/) | CIS Controls v8.1 (IG1–IG3) y referencia de líneas base de *hardening* para Windows Server 2025 y Azure Storage. | Controles con atribución · Benchmarks privados |
-| **06** | 🎯 MITRE ATT&CK | [`06-mitre-attck`](./06-mitre-attck/) | Metodología de mapeo riguroso, mejores prácticas y conversión de CTI en defensa accionable. | Guías de referencia metodológica |
+| Módulo | Directorio | Alcance Principal | Disponibilidad / Licencia |
+| :--- | :--- | :--- | :--- |
+| **01 · Marco Legal Nacional** | [`01-marco-legal-venezuela`](./01-marco-legal-venezuela/) | Leyes TIC de Venezuela, telecomunicaciones, interoperabilidad, plan sectorial y análisis de datos personales. | Documentos públicos oficiales |
+| **02 · Normativa SUSCERTE** | [`02-suscerte-venezuela`](./02-suscerte-venezuela/) | Providencias, clasificación de información, normas PKI, auditoría TIC, PEI 2026–2031 y guías prácticas. | Material oficial de libre acceso |
+| **03 · Estándares ISO/IEC** | [`03-estandares-iso-iec`](./03-estandares-iso-iec/) | Catálogo de 10 normas ISO/IEC aplicadas a SGSI, riesgos, privacidad, IA, continuidad, servicios TI y auditoría. | Referencia privada *(cumplimiento IP)* |
+| **04 · Marcos NIST** | [`04-marcos-nist`](./04-marcos-nist/) | CSF 2.0, SP 800-53 Rev. 5.2.0, SP 800-61 Rev. 3, SP 800-63-4, SP 800-207 (*Zero Trust*) y AI RMF 1.0. | Dominio público oficial |
+| **05 · Controles CIS** | [`05-controles-cis`](./05-controles-cis/) | CIS Controls v8.1 (IG1–IG3) y referencia de líneas base de *hardening* para Windows Server 2025 y Azure Storage. | Controles con atribución · Benchmarks privados |
+| **06 · MITRE ATT&CK** | [`06-mitre-attck`](./06-mitre-attck/) | Metodología de mapeo riguroso, mejores prácticas y conversión de CTI en defensa accionable. | Guías de referencia metodológica |
 
 ---
 
@@ -125,15 +120,21 @@ En cumplimiento estricto de derechos de autor, los textos íntegros de ISO/IEC s
 
 ---
 
-## 🔗 Matriz de Trazabilidad GRC (Nacional ↔ Internacional)
+## 🔗 Matriz de Trazabilidad GRC: Por Qué Importa Conectar lo Legal con lo Técnico
 
-| Dominio | Marco Venezuela | Estándares ISO/IEC | Marcos NIST | Controles CIS / Hardening | Enfoque MITRE ATT&CK |
+En entornos corporativos reales, las leyes establecen **qué debe protegerse**, pero no indican cómo configurar un servidor; a la inversa, una configuración técnica segura por sí sola no basta si no puede demostrarse ante una auditoría que responde a un requisito normativo.
+
+Esta matriz resuelve esa brecha bajo el principio de **"implementar una vez, cumplir con múltiples marcos"**: permite justificar decisiones técnicas ante gerencia, reducir duplicidad de controles y evidenciar trazabilidad directa entre la regulación venezolana, los estándares internacionales y las amenazas reales.
+
+| Dominio | Requisito Local (Venezuela) | Gobierno (ISO/IEC) | Arquitectura (NIST) | Control Técnico (CIS / Hardening) | Amenaza Mitigada (MITRE ATT&CK) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Clasificación e Intercambio** | Providencia 09 · Ley de Interoperabilidad | ISO 27002 (`A.5.12`) | CSF 2.0 (`ID.AM` · `PR.DS`) | CIS Control 3 (Data Protection) | Collection · Exfiltration |
 | **Identidad, PKI y Zero Trust** | LMDFE · Normas PKI SUSCERTE | ISO 27002 (`A.5.15`–`A.5.18`) | SP 800-63-4 · SP 800-207 | CIS Controles 5 y 6 · Win Server 2025 | Credential Access · Privilege Escalation |
 | **Privacidad y Nube** | Análisis Protección de Datos VE | ISO/IEC 27701:2025 | SP 800-53 (Controles PT) | CIS Control 3 · Azure Storage v2.0.1 | Discovery · Exfiltration |
 | **Gobernanza y Riesgo de IA** | LOCTI · Ley de Infogobierno | ISO/IEC 42001:2023 · 27005:2022 | NIST AI RMF 1.0 · CSF (`GV.RM`) | CIS Controles 1, 2 y 4 | Gestión de superficie y abuso |
 | **Auditoría, Resiliencia e Incidentes** | Normas 043, 045, 075 · LECDI | ISO 19011:2026 · ISO 22301:2019 | SP 800-61 Rev. 3 (`DE.CM` · `RS.MA`) | CIS Controles 8 y 17 | Mapeo CTI · Defense Evasion · Impact |
+
+> **Ejemplo práctico de lectura:** Al fortalecer la identidad en **Windows Server 2025** siguiendo los **CIS Controles 5 y 6**, una organización bloquea técnicas de *Credential Access* y *Privilege Escalation* (**MITRE ATT&CK**), satisface la arquitectura de identidad y *Zero Trust* (**NIST SP 800-63-4 / 800-207**), demuestra cumplimiento de los controles `A.5.15`–`A.5.18` de **ISO/IEC 27002:2022** y respalda la integridad de credenciales y firmas exigida por la **LMDFE y SUSCERTE**.
 
 ---
 
@@ -146,6 +147,8 @@ En cumplimiento estricto de derechos de autor, los textos íntegros de ISO/IEC s
 - **Alcance:** Este repositorio tiene fines de documentación técnica, arquitectura de cumplimiento y estudio en ciberseguridad y GRC; no sustituye asesoría jurídica ni auditorías formales de certificación.
 
 ---
+
+*Arquitectura documental de Ciberseguridad y GRC · Actualizado diciembre 2026*
 
 <div align="center">
 <sub>Arquitectura documental de Ciberseguridad y GRC · Actualizado diciembre 2026</sub>
