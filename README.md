@@ -21,6 +21,19 @@ La ciberseguridad efectiva exige trazabilidad completa entre **obligación legal
 
 ---
 
+## 💡 Valor Práctico: Aspectos Críticos que Suelen Pasar Desapercibidos
+
+En muchos entornos empresariales la seguridad informática aún se limita al mantenimiento reactivo o al antivirus, dejando expuestos puntos clave que solo salen a la luz cuando ocurre una interrupción, una pérdida de datos o una auditoría. Este compendio sirve como referencia ordenada para atender cuatro frentes habituales del negocio:
+
+| Aspecto que suele pasar desapercibido | Impacto real en la operación | Cómo lo respalda este repositorio |
+| :--- | :--- | :--- |
+| **Configuraciones por defecto y accesos sin control** | Cuentas compartidas, privilegios excesivos o servidores sin endurecimiento facilitan incidentes de *ransomware*, robo de credenciales y paradas de servicio. | Controles CIS v8.1, *hardening* (Windows Server 2025 / Azure) y arquitectura *Zero Trust* (`04`, `05`). |
+| **Falta de trazabilidad y evidencia digital válida** | Sin registros de auditoría (*logs*) ni resguardo adecuado, ante un fraude interno o incidente resulta difícil reconstruir lo ocurrido o sustentar acciones legales. | LECDI, LMDFE, Normas de Auditoría SUSCERTE e ISO 19011 (`01`, `02`, `03`). |
+| **Continuidad operativa no documentada** | Depender de respaldos informales sin procedimientos claros de respuesta convierte un fallo técnico o ataque en días de inactividad y pérdidas financieras. | ISO 22301 (Continuidad) y NIST SP 800-61 Rev. 3 (Respuesta a incidentes) (`03`, `04`). |
+| **Uso de nube, datos sensibles e IA sin lineamientos** | Manejar información corporativa, de clientes o de empleados sin criterios de clasificación expone activos críticos y genera vulnerabilidades silenciosas. | Providencia 09, análisis de protección de datos, ISO/IEC 27701, 42001 y NIST AI RMF (`01`, `02`, `03`, `04`). |
+
+---
+
 ## 🏗️ Cómo está Organizado este Marco (De la Ley al Control Técnico)
 
 En lugar de agrupar documentos de forma aislada, el repositorio sigue el **orden lógico con el que se construye un programa real de seguridad de la información**, avanzando desde el mandato legal hasta la validación técnica frente a ataques:
@@ -149,7 +162,3 @@ Esta matriz resuelve esa brecha bajo el principio de **"implementar una vez, cum
 ---
 
 *Arquitectura documental de Ciberseguridad y GRC · Actualizado diciembre 2026*
-
-<div align="center">
-<sub>Arquitectura documental de Ciberseguridad y GRC · Actualizado diciembre 2026</sub>
-</div>
